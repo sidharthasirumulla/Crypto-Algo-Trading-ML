@@ -1,0 +1,9 @@
+{
+  "threshold_used": 0.55,
+  "data_source": "synthetic",
+  "run_at": "2026-11-30 12:30:09.122531+00:00",
+  "n_symbols": 10,
+  "n_folds": 6,
+  "test_start": "2025-06-07 11:00:00",
+  "test_end": "2026-11-29 11:00:00"
+}

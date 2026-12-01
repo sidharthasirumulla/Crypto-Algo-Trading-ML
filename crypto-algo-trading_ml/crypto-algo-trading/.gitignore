@@ -1,0 +1,11 @@
+# data & models never go to git - keep them on a drive/bucket (see README)
+data/
+*.parquet
+*.pkl
+*.joblib
+.env
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+*.log

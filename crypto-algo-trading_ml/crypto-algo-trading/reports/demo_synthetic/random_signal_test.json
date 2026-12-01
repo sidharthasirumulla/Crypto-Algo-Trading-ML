@@ -1,0 +1,12 @@
+{
+  "statistic": "mean net return per trade (S2 rule: top-3, P>=thr, 24h hold)",
+  "threshold": 0.55,
+  "actual": 0.008856045699872894,
+  "actual_trades": 7025,
+  "null_mean": 0.0006472567539889037,
+  "null_std": 0.0005857585052984707,
+  "null_p95": 0.0015840426054202605,
+  "z": 14.013947508455276,
+  "p_value": 0.001996007984031936,
+  "n_perm": 500
+}
